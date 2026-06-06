@@ -1,0 +1,87 @@
+.app {
+  text-align: center;
+  font-family: Arial, sans-serif;
+  max-width: 500px;
+  margin: 20px auto;
+  padding: 20px;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  gap: 5px;
+  justify-content: center;
+  margin: 20px auto;
+}
+
+.square {
+  width: 100px;
+  height: 100px;
+  background: #fff;
+  border: 2px solid #333;
+  font-size: 36px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.square:hover:not(:disabled) {
+  background: #f0f0f0;
+  transform: scale(0.98);
+}
+
+.square.winning {
+  background: #90ee90;
+}
+
+.status {
+  font-size: 24px;
+  margin: 10px 0;
+}
+
+.controls {
+  margin: 20px;
+}
+
+.controls button {
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  background: #007bff;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.history {
+  margin-top: 20px;
+  text-align: left;
+  display: inline-block;
+}
+
+.history ul {
+  list-style: none;
+  padding: 0;
+}
+
+.history li {
+  margin: 5px 0;
+}
+
+.history button {
+  background: #eee;
+  border: 1px solid #ccc;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+@media (max-width: 450px) {
+  .square {
+    width: 70px;
+    height: 70px;
+    font-size: 24px;
+  }
+  .board {
+    grid-template-columns: repeat(3, 70px);
+  }
+}
